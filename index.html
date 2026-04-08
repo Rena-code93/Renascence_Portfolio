@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renascence Dey - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Renascence Dey</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#education" class="nav-link">Education</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Renascence Dey</span>
+                </h1>
+                <h2 class="hero-subtitle">B.Tech CSE(AIML) Student</h2>
+                <p class="hero-description">
+                    Passionate about Artificial Intelligence, Machine Learning, and creating innovative solutions. 
+                    Currently pursuing B.Tech in Computer Science Engineering with specialization in AIML at JIS College of Engineering.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                    <button class="edit-profile-btn" onclick="openEditModal()" title="Edit Profile">
+                        <i class="fas fa-edit"></i>
+                    </button>
+                    <div class="profile-img">
+                        <img src="profile.jpg" alt="Renascence Dey" class="profile-photo">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="profile-info">
+                        <h3 id="profile-name">Renascence Dey</h3>
+                        <p id="profile-degree">B.Tech CSE(AIML)</p>
+                        <p id="profile-college">JIS College of Engineering</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I am a B.Tech CSE (AIML) student at JIS College of Engineering, passionate about software
+                        development, data structures, algorithms, and emerging technologies. I enjoy solving complex
+                        problems and building practical, real-world applications.
+                    </p>
+                    <p>
+                        With a strong foundation in programming and a constant desire to learn, I focus on improving
+                        my problem-solving skills and exploring new tools, frameworks, and ideas that help me grow as
+                        a developer.
+                    </p>
+                    <div class="about-details">
+                        <div class="detail-row">
+                            <span class="detail-label">College:</span>
+                            <span class="detail-value">JIS College of Engineering</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Degree:</span>
+                            <span class="detail-value">Bachelor of Technology</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Specialization:</span>
+                            <span class="detail-value">Computer Science & Engineering (AIML)</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Email:</span>
+                            <span class="detail-value">deyrenascence@email.com</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Location:</span>
+                            <span class="detail-value">Alipurduar, West Bengal, India</span>
+                        </div>
+                    </div>
+                    <div class="resume-button-container">
+                        <a href="resume.pdf" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-eye"></i> View Resume
+                        </a>
+                        <a href="resume.pdf" class="btn btn-secondary" target="_blank" download>
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>2+</h3>
+                            <p>Years of Learning</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>25+</h3>
+                            <p>Technologies</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>B.Tech Computer Science Engineering (AIML)</h3>
+                        <h4>JIS College of Engineering</h4>
+                        <span class="timeline-date">2023 - 2027</span>
+                        <p>
+                            Pursuing Bachelor of Technology in Computer Science Engineering with specialization 
+                            in Artificial Intelligence and Machine Learning. Learning advanced concepts in AI, 
+                            ML algorithms, data structures, and software engineering.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Higher Secondary Education</h3>
+                        <h4>Science Stream</h4>
+                        <span class="timeline-date">2020 - 2023</span>
+                        <p>
+                            Completed higher secondary education with focus on Mathematics, Physics, and Chemistry, 
+                            laying a strong foundation for engineering studies.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>C++</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>C</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Web Technologies</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-angular"></i>
+                            <span>Angular</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Frameworks</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>SQL</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-terminal"></i>
+                            <span>Command Line</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <!-- Event-Organizer-Smart-Assistant -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Event-Organizer-Smart-Assistant</h3>
+                        <p>
+                            A smart assistant to help organize and manage events with automated reminders,
+                            task tracking, and an intuitive interface for attendees and organizers.
+                        </p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>AI/ML</span>
+                            <span>APIs</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Rena-code93/Event-Organizer-Smart-Assistant" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HackMate -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>HackMate</h3>
+                        <p>
+                            A collaboration platform designed for hackathons to help participants form teams,
+                            share ideas, and manage projects efficiently during events.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Rena-code93/HackMate" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Smart-Plate-App -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Smart-Plate-App</h3>
+                        <p>
+                            A smart food-tracking and recommendation app that helps users monitor meals,
+                            track nutrition, and receive personalized suggestions.
+                        </p>
+                        <div class="project-tech">
+                            <span>Android</span>
+                            <span>Java/Kotlin</span>
+                            <span>REST APIs</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Rena-code93/Smart-Plate-App" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MediLoopMain -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-notes-medical"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>MediLoopMain</h3>
+                        <p>
+                            A healthcare-focused application that manages medical records, appointments,
+                            and provides an easy interface for patients and doctors.
+                        </p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Django/Flask</span>
+                            <span>SQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Rena-code93/MediLoopMain_StatusCode2" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ZeroWasteMart -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>ZeroWasteMart</h3>
+                        <p>
+                            An eco-friendly marketplace concept that connects users to surplus or reusable
+                            goods, reducing waste and promoting sustainable living.
+                        </p>
+                        <div class="project-tech">
+                            <span>Full Stack</span>
+                            <span>JavaScript</span>
+                            <span>Database</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Rena-code93/ZeroWasteMart" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Neuro Ai -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Neuro Ai</h3>
+                        <p>
+                            An AI-powered project focused on neural network-based solutions,
+                            exploring deep learning techniques for intelligent automation.
+                        </p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Deep Learning</span>
+                            <span>Neural Networks</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Rena-code93/NeuroScan_AI_Frontend" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect!</h3>
+                    <p>
+                        I'm always interested in new opportunities and collaborations. 
+                        Feel free to reach out if you'd like to work together or just say hello!
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>deyrenascence@email.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 9339753472</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Alipurduar, West Bengal, India</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/renascence-dey-b422642b9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/Rena-code93" class="social-link" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.instagram.com/sugarplum.aura?igsh=aW41ZjF3dGV0bzhp" class="social-link" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Renascence Dey. All Rights Reserved.</p>
+            <p class="footer-degree">BTech Computer Science & Engineering (AI & ML)</p>
+            <nav class="footer-nav">
+                <a href="#home">Home</a>
+                <span class="footer-separator">|</span>
+                <a href="#about">About</a>
+                <span class="footer-separator">|</span>
+                <a href="#skills">Skills</a>
+                <span class="footer-separator">|</span>
+                <a href="#projects">Projects</a>
+                <span class="footer-separator">|</span>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Edit Profile Modal -->
+    <div id="editProfileModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Edit Profile</h2>
+                <button class="close-modal" onclick="closeEditModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="editProfileForm">
+                    <div class="form-group">
+                        <label for="edit-name">Name</label>
+                        <input type="text" id="edit-name" name="name" value="Renascence Dey" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-degree">Degree</label>
+                        <input type="text" id="edit-degree" name="degree" value="B.Tech CSE(AIML)" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-college">College</label>
+                        <input type="text" id="edit-college" name="college" value="JIS College of Engineering" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Profile Picture</label>
+                        <div class="photo-upload-container">
+                            <div class="photo-preview">
+                                <img id="photo-preview-img" src="profile.jpg" alt="Profile Preview">
+                                <div id="photo-preview-placeholder" class="photo-placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            <div class="upload-options">
+                                <input type="file" id="edit-photo-file" name="photo" accept="image/*" capture="environment" style="display: none;">
+                                <div class="upload-buttons">
+                                    <button type="button" class="btn-upload" onclick="document.getElementById('edit-photo-file').click()">
+                                        <i class="fas fa-images"></i> Choose from Gallery
+                                    </button>
+                                    <button type="button" class="btn-upload" onclick="openCamera()">
+                                        <i class="fas fa-camera"></i> Take Photo
+                                    </button>
+                                </div>
+                                <p class="upload-hint">Or enter image URL below</p>
+                                <input type="text" id="edit-photo-url" name="photo-url" placeholder="Enter image URL" style="margin-top: 0.5rem;">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-actions">
+                        <button type="button" class="btn btn-secondary" onclick="closeEditModal()">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Save Changes</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
